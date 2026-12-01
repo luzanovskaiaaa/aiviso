@@ -15,6 +15,13 @@ export const metadata: Metadata = {
 
 const POSTS = [
   {
+    slug: "beydzh-vybor-pokupateley-wildberries",
+    title: "Бейдж «Выбор покупателей» на Wildberries: как получить и удержать",
+    excerpt:
+      "Условия WB для получения бейджа, какие метрики важны, скрытые стоп-факторы и чек-лист из 14 пунктов. Кейс: заказы выросли на 67% после получения бейджа без рекламы.",
+    date: "2026-12-01",
+  },
+  {
     slug: "zapolnenie-kartochki-wildberries-2026",
     title: "Как заполнить карточку товара на Wildberries: пошаговое руководство 2026",
     excerpt:
