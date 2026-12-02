@@ -15,6 +15,13 @@ export const metadata: Metadata = {
 
 const POSTS = [
   {
+    slug: "planirovanie-zakupok-marketpleys-2026",
+    title: "Как планировать закупки для маркетплейса: квартальный план и расчёт страхового запаса",
+    excerpt:
+      "Формула страхового запаса, точка повторного заказа, сезонные коэффициенты и чек-лист из 16 пунктов для Wildberries и Ozon. Кейс: правильный расчёт сэкономил 48 000 ₽ за квартал на хранении и заморозке оборотки.",
+    date: "2026-12-02",
+  },
+  {
     slug: "beydzh-vybor-pokupateley-wildberries",
     title: "Бейдж «Выбор покупателей» на Wildberries: как получить и удержать",
     excerpt:
