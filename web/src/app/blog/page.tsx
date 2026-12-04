@@ -15,6 +15,13 @@ export const metadata: Metadata = {
 
 const POSTS = [
   {
+    slug: "massovaya-zagruzka-kartochek-wb-ozon",
+    title: "Массовая загрузка карточек на Wildberries и Ozon: как залить 100 товаров за один день",
+    excerpt:
+      "Excel-шаблоны, API, типичные ошибки и чек-лист из 18 пунктов. Кейс: 160 карточек с полным комплектом фото за 3 дня вместо 3 недель при бюджете в 10 раз меньше студийного.",
+    date: "2026-12-04",
+  },
+  {
     slug: "seo-kartochki-wildberries",
     title: "SEO для карточки Wildberries в 2026: пошаговый гайд для селлеров",
     excerpt:
