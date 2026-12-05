@@ -15,6 +15,13 @@ export const metadata: Metadata = {
 
 const POSTS = [
   {
+    slug: "uvelichit-sredniy-chek-marketpleys",
+    title: "7 способов поднять средний чек на маркетплейсе без новых товаров",
+    excerpt:
+      "Мультипаки, ценовые якоря, комплекты и психология упаковки — 7 рабочих методов для WB и Ozon с кейсами и цифрами. Кейс: +38% выручки за 3 недели без увеличения числа заказов.",
+    date: "2026-12-05",
+  },
+  {
     slug: "massovaya-zagruzka-kartochek-wb-ozon",
     title: "Массовая загрузка карточек на Wildberries и Ozon: как залить 100 товаров за один день",
     excerpt:
