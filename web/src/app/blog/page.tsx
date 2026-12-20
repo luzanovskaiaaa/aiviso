@@ -15,6 +15,13 @@ export const metadata: Metadata = {
 
 const POSTS = [
   {
+    slug: "test-5-sekund-kartochka-marketpleys",
+    title: "Тест 5 секунд для карточки: как проверить её глазами покупателя",
+    excerpt:
+      "Проверка карточки WB и Ozon за 15 минут: 5 вопросов незнакомым людям, тест на смартфоне и чек-лист из 14 пунктов. Кейс: CTR с 1,9% до 3,4% после трёх правок за один вечер.",
+    date: "2026-12-20",
+  },
+  {
     slug: "podgotovka-k-23-fevralya-8-marta-marketpleys",
     title: "Подготовка к 23 февраля и 8 марта на WB и Ozon: план на 10 недель",
     excerpt:
