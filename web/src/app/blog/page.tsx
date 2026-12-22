@@ -15,6 +15,13 @@ export const metadata: Metadata = {
 
 const POSTS = [
   {
+    slug: "fotootzyvy-pokupateley-marketpleys",
+    title: "Фотоотзывы на Wildberries и Ozon: как получить и как использовать",
+    excerpt:
+      "Вкладыши, сообщения и разбор снимков покупателей без нарушений правил площадок. Кейс: доля отзывов с фото выросла с 4% до 17%, возвраты по ожиданиям упали с 5,2% до 3,1%.",
+    date: "2026-12-22",
+  },
+  {
     slug: "skolko-foto-v-kartochke",
     title: "Сколько фото в карточке на WB и Ozon: оптимальное число и порядок кадров",
     excerpt:
