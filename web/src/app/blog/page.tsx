@@ -15,6 +15,13 @@ export const metadata: Metadata = {
 
 const POSTS = [
   {
+    slug: "novogodnie-kanikuly-marketpleys-2027",
+    title: "Новогодние каникулы на маркетплейсе: что сделать до 31 декабря",
+    excerpt:
+      "Остатки, цены, реклама, поддержка и фото на время праздников. График по дням, расчёт запаса на 14 дней и чек-лист из 16 пунктов, чтобы вернуться 11 января без пустых полок.",
+    date: "2026-12-23",
+  },
+  {
     slug: "fotootzyvy-pokupateley-marketpleys",
     title: "Фотоотзывы на Wildberries и Ozon: как получить и как использовать",
     excerpt:
