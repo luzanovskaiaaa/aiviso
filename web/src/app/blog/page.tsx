@@ -15,6 +15,13 @@ export const metadata: Metadata = {
 
 const POSTS = [
   {
+    slug: "kompozitsiya-foto-tovara",
+    title: "Композиция фото товара: как кадрировать для Wildberries и Ozon",
+    excerpt:
+      "Доля товара в кадре, поля, ракурс и safe-зона под бейджи площадок. Таблица по типам товаров, чек-лист из 14 пунктов и кейс: CTR с 2,2% до 3,9% после перекадрирования без пересъёмки.",
+    date: "2026-12-28",
+  },
+  {
     slug: "inventarizatsiya-sklada-marketpleys-2026",
     title: "Инвентаризация на WB и Ozon: сверка остатков до 31 декабря",
     excerpt:
