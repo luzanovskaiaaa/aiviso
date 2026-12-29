@@ -15,6 +15,13 @@ export const metadata: Metadata = {
 
 const POSTS = [
   {
+    slug: "cvet-tovara-na-foto-balans-belogo",
+    title: "Цвет товара на фото: баланс белого и возвраты «не тот цвет»",
+    excerpt:
+      "Свет, серая карта, пресеты и проверка на трёх экранах. Таблица ошибок по оттенкам, чек-лист из 14 пунктов и кейс: возвраты по причине «не соответствует фото» упали с 11% до 5%.",
+    date: "2026-12-29",
+  },
+  {
     slug: "kompozitsiya-foto-tovara",
     title: "Композиция фото товара: как кадрировать для Wildberries и Ozon",
     excerpt:
