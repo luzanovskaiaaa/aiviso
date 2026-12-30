@@ -15,6 +15,13 @@ export const metadata: Metadata = {
 
 const POSTS = [
   {
+    slug: "format-ves-faila-foto-marketpleys",
+    title: "Формат и вес фото для Wildberries и Ozon: JPEG, sRGB и сжатие без потери чёткости",
+    excerpt:
+      "JPEG или PNG, какой вес файла и цветовой профиль выбрать, как сжимать, чтобы площадка не превратила кадр в мыло. Чек-лист из 13 пунктов перед загрузкой.",
+    date: "2026-12-30",
+  },
+  {
     slug: "cvet-tovara-na-foto-balans-belogo",
     title: "Цвет товара на фото: баланс белого и возвраты «не тот цвет»",
     excerpt:
