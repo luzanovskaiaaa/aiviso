@@ -15,6 +15,13 @@ export const metadata: Metadata = {
 
 const POSTS = [
   {
+    slug: "kak-fotografirovat-tovary-dlya-zhivotnyh",
+    title: "Как фотографировать товары для животных: лежанки, игрушки, миски, корма",
+    excerpt:
+      "Свет, масштаб, питомец в кадре и размерный слайд для зоотоваров на Wildberries и Ozon. Таблица ошибок и чек-лист из 15 пунктов перед загрузкой.",
+    date: "2027-01-01",
+  },
+  {
     slug: "format-ves-faila-foto-marketpleys",
     title: "Формат и вес фото для Wildberries и Ozon: JPEG, sRGB и сжатие без потери чёткости",
     excerpt:
