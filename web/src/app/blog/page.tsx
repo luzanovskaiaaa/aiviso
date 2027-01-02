@@ -15,6 +15,13 @@ export const metadata: Metadata = {
 
 const POSTS = [
   {
+    slug: "foto-stekla-i-blestyashchih-tovarov",
+    title: "Фото стекла и блестящих товаров: как убрать блики и показать форму",
+    excerpt:
+      "Схемы света для стекла, металла и глянца, фон, ретушь и чек-лист из 15 пунктов. Кейс: CTR карточки вырос с 1,8% до 4,1% после переделки кадров.",
+    date: "2027-01-02",
+  },
+  {
     slug: "kak-fotografirovat-tovary-dlya-zhivotnyh",
     title: "Как фотографировать товары для животных: лежанки, игрушки, миски, корма",
     excerpt:
